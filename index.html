@@ -14,23 +14,40 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+   
 </head>
 
-<body class="h-screen items-start justify-center">
+<body class="h-screen justify-center flex-col flex">
 
-    <main class="flex w-full max-w-sm shadow-sm mt-40">
+    <div class="full-wrapper justify-center flex flex-wrap mx-auto mt-[80px]">
+
+        <div class="text-center text-white mx-auto rounded-lg w-full max-w-sm">
+            <h1 class=" text-3xl font-semibold">Copy-in-clipboard</h1>
+        <p class=" text-sm mt-2">Stop retyping. Start pasting.</p>
+    </div>
+
+
+    <main class="flex w-full max-w-sm shadow-sm mt-10">
 
         <input type="text" placeholder="Write anything here..." aria-label="form" id="input" 
             class="flex-1 p-3 border border-gray-300 rounded-l-lg focus:outline-none bg-white text-gray-700">
 
         <button onclick="app()" 
-                class="bg-blue-800 hover:bg-blue-700 hover:shadow-lg hover:shadow-blue-500/50 text-white font-medium px-6 py-3 rounded-r-lg transition-colors">
+            class="bg-blue-800 hover:bg-blue-700 hover:shadow-lg hover:shadow-blue-500/50 text-white font-medium px-6 py-3 rounded-r-lg transition-colors">
             Copy
         </button>
-        
+
+        </div>
     </main>
 
+     
+    <footer class="text-center justify-center text-white p-1 mt-[435px]">
+        Made with ❤ by Muhammad Hanif -- <a class="text-blue-500 underline" href="https://github.com/Official192" target="_blank">Github</a>
+    </footer> 
+   
 
     <script src="script.js"></script>
 </body>
