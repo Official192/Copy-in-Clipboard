@@ -1,0 +1,14 @@
+body {
+    background: linear-gradient(-50deg, #0f0c29, #302b63, #24243e);
+    font-family: "Manrope",sans-serif;
+}
+
+@media screen and (max-width: 768px) {
+    main {
+        justify-content: center;
+        max-width: 1rem !important;
+    }
+
+    footer{ margin-top: 364px !important; }
+    .full-wrapper{ margin-top: 40px !important; }
+}
